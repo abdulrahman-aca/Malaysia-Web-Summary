@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CycleX - Project Summary</title>
+    <link rel="shortcut icon" href="./cyclex.png" type="image/png">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+        :root {
+            --primary-green: #2ECC71;
+            --secondary-blue: #3498DB;
+            --dark-bg: #2c3e50;
+            --light-bg: #ecf0f1;
+            --card-bg: #ffffff;
+            --dark-text: #34495e;
+            --light-text: #ffffff;
+            --border-color: #e0e6ed;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.7;
+            color: var(--dark-text);
+            background-color: var(--light-bg);
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        /* --- Header --- */
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 30px;
+            background-color: var(--card-bg);
+            border-radius: 10px;
+            border: 1px solid var(--border-color);
+        }
+
+        .header .logos {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .header .logos .cyclex-logo {
+            height: 80px;
+        }
+
+        .header .logos .steam-logo {
+            height: 60px;
+        }
+
+        .header h1 {
+            color: var(--dark-bg);
+            font-size: 2.5rem;
+            margin-bottom: 5px;
+        }
+
+        .header p {
+            font-size: 1.1rem;
+            color: #7f8c8d;
+        }
+
+        /* --- Content Card --- */
+        .content-card {
+            background: var(--card-bg);
+            padding: 30px;
+            margin-bottom: 30px;
+            border-radius: 10px;
+            border: 1px solid var(--border-color);
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        }
+
+        .content-card h2 {
+            font-size: 1.8rem;
+            color: var(--dark-bg);
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--primary-green);
+            display: inline-block;
+        }
+
+        .content-card p,
+        .content-card li {
+            font-size: 1rem;
+            margin-bottom: 10px;
+        }
+
+        .content-card ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        .content-card ul li {
+            padding-left: 25px;
+            position: relative;
+        }
+
+        .content-card ul li::before {
+            content: '✓';
+            color: var(--primary-green);
+            font-weight: 700;
+            position: absolute;
+            left: 0;
+            top: 0;
+        }
+
+        /* --- Specific Sections --- */
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 20px;
+            text-align: center;
+        }
+
+        .team-member img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid var(--light-bg);
+            margin-bottom: 10px;
+        }
+
+        .team-member h4 {
+            font-size: 1.1rem;
+            margin: 0;
+        }
+
+        .two-column-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+
+        /* --- Footer --- */
+        .footer {
+            text-align: center;
+            padding: 20px;
+            color: #7f8c8d;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            .two-column-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header class="header">
+            <div class="logos">
+                <img src="./steam.png" alt="STEAM Academy Logo" class="steam-logo">
+                <img src="./cyclex.png" alt="CycleX Logo" class="cyclex-logo">
+            </div>
+            <h1>CycleX Project Summary</h1>
+            <p>Malaysia Frontend Competition Entry</p>
+        </header>
+
+        <main>
+            <section class="content-card">
+                <h2>Project Overview & Mission</h2>
+                <p><strong>CycleX</strong> is a smart recycling platform designed to make environmental responsibility
+                    simple, engaging, and fun. Our mission is to change the way our community thinks about waste,
+                    transforming it from a problem into a valuable opportunity. By connecting users with recycling
+                    information and tracking their impact, we aim to foster a sustainable mindset and create a cleaner
+                    future, one bottle at a time.</p>
+            </section>
+
+            <div class="two-column-grid">
+                <section class="content-card">
+                    <h2>Our Technical Journey: What We Learned in JavaScript</h2>
+                    <p>Building CycleX was a hands-on learning experience. We applied several core JavaScript concepts
+                        to bring our vision to life:</p>
+                    <ul>
+                        <li><strong>DOM Manipulation:</strong> We learned to dynamically change website content, such as
+                            updating user statistics and recycling progress without reloading the page.</li>
+                        <li><strong>Event Handling:</strong> We implemented event listeners to make the site
+                            interactive, handling user actions like button clicks for logging waste and form submissions
+                            for signing up.</li>
+                        <li><strong>Understanding Data Structures:</strong> We explored how arrays and objects can be
+                            used to structure and manage data, preparing us to handle user information in a real-world
+                            application.</li>
+                        <li><strong>Functions & Modularity:</strong> We organized our code into reusable functions to
+                            keep it clean, readable, and efficient.</li>
+                    </ul>
+                </section>
+
+                <section class="content-card">
+                    <h2>Business Model & Viability</h2>
+                    <p>To demonstrate that CycleX has the potential for real-world application, we have outlined a
+                        viable business model to ensure its long-term impact and sustainability:</p>
+                    <ul>
+                        <li><strong>B2B Partnerships:</strong> We plan to partner with local recycling centers and waste
+                            management companies, offering them a platform to connect directly with residents and
+                            businesses. They would pay a subscription fee for premium listings and access to anonymized
+                            waste data.</li>
+                        <li><strong>Corporate Sponsorships:</strong> Eco-conscious corporations can sponsor
+                            community-wide recycling challenges or educational content on the platform, aligning their
+                            brand with sustainability.</li>
+                        <li><strong>Gamified Freemium Model:</strong> The core app will be free for all users. A future
+                            premium tier could offer advanced personal analytics, exclusive rewards, and leaderboards
+                            for a small monthly fee.</li>
+                    </ul>
+                </section>
+            </div>
+
+
+            <section class="content-card">
+                <h2>Meet the Team</h2>
+                <div class="team-grid">
+                    <div class="team-member">
+                        <img src="https://s3.eu-central-1.amazonaws.com/uploads.mangoweb.org/shared-prod/visegradfund.org/uploads/2021/08/placeholder-male.jpg"
+                            alt="Adam's Photo">
+                        <h4>Adam</h4>
+                    </div>
+                    <div class="team-member">
+                        <img src="https://s3.eu-central-1.amazonaws.com/uploads.mangoweb.org/shared-prod/visegradfund.org/uploads/2021/08/placeholder-male.jpg"
+                            alt="Hozaifa's Photo">
+                        <h4>Hozaifa</h4>
+                    </div>
+                    <div class="team-member">
+                        <img src="https://s3.eu-central-1.amazonaws.com/uploads.mangoweb.org/shared-prod/visegradfund.org/uploads/2021/08/placeholder-male.jpg"
+                            alt="Ammar's Photo">
+                        <h4>Ammar</h4>
+                    </div>
+                    <div class="team-member">
+                        <img src="https://s3.eu-central-1.amazonaws.com/uploads.mangoweb.org/shared-prod/visegradfund.org/uploads/2021/08/placeholder-male.jpg"
+                            alt="Fares's Photo">
+                        <h4>Fares</h4>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2025 CycleX Team | STEAM Academy</p>
+        </footer>
+
+    </div>
+
+</body>
+
+</html>
